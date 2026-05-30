@@ -1,0 +1,20 @@
+# Ignorer les fichiers compilés et exécutables
+*.exe
+*.obj
+*.ilk
+*.pdb
+*.bin
+*.pdb
+
+# Ignorer les fichiers temporaires
+*.txt
+*.tmp
+
+# Ignorer les dossiers de build
+Debug/
+Release/
+build/
+.vs/
+
+# Garder seulement les fichiers .c
+!*.c
