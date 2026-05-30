@@ -1,0 +1,3 @@
+koko,25
+mahdi,40
+ali,80
